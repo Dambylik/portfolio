@@ -2,11 +2,11 @@
 :root{--blue:#314be1;--line:#cecec6;background:#faf9f4;color:#191a1c;font:16px Arial,sans-serif;scroll-padding-top:24px}
 body{width:min(1120px,88%);margin:auto}
 a{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:none}
-a:hover,.brand span,em,small{color:var(--blue)}
+a:not(.brand):hover,em,small{color:var(--blue)}
 header,nav,.hero,.heading,.links,h3,small{display:flex;align-items:center}
 header,.hero,.heading,h3{justify-content:space-between}
 header{height:86px;border-bottom:1px solid var(--line)}
-.brand{font:bold 30px Arial;letter-spacing:-2px;gap:0}
+.brand{font:normal 38px/1 Georgia,serif;letter-spacing:-.065em;gap:0}
 nav{gap:36px;font-size:15px}
 .hero{padding:76px 0 86px;gap:4%}
 .hero>div:first-child{width:60%}
@@ -28,9 +28,9 @@ section+section,footer{border-top:1px solid var(--line);padding:48px 0 80px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:54px 36px}
 .project{display:block}
 .art{border-radius:18px;overflow:hidden;background:#dce1ff;color:#3046cc;margin-bottom:24px}
-.project:nth-child(2) .art{background:#ffdfca;color:#c7471d}
-.project:nth-child(3) .art{background:#dcf0cf;color:#226343}
-.project:nth-child(4) .art{background:#e8ddfa;color:#6238ac}
+.project:nth-child(6) .art{background:#ffdfca;color:#c7471d}
+.project:nth-child(2) .art{background:#dcf0cf;color:#226343}
+.project:nth-child(3) .art{background:#e8ddfa;color:#6238ac}
 .art svg{display:block;transition:transform .35s}
 .project:hover .art svg{transform:scale(1.05)}
 b{font-size:14px;font-weight:500}
@@ -40,7 +40,7 @@ article small{margin-top:9px}
 footer>a{margin-top:24px;font-size:clamp(18px,3vw,34px)}
 footer .links a:last-child{margin-left:auto}
 @media(max-width:760px){
-header{height:66px}nav{gap:15px;font-size:13px}.brand{font-size:24px}
+header{height:66px}nav{gap:15px;font-size:13px}.brand{font-size:28px}
 .hero{flex-direction:column-reverse;gap:36px;padding:38px 0 52px}
 .portrait{width:min(57%,245px)}.hero>div:first-child{width:100%}
 h1{font-size:14.5vw;margin:16px 0}.links{gap:18px}
