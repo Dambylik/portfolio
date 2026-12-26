@@ -22,7 +22,7 @@ p{color:#51535b;line-height:1.62;max-width:535px;margin:14px 0}
 .portrait img{width:90%;display:block;margin:auto;border-radius:50%}
 .portrait svg{position:absolute;width:111%;left:-5%;top:-7%}
 section+section,footer{border-top:1px solid var(--line);padding:48px 0 80px}
-.heading,#experience h2{margin-bottom:36px}
+.heading,#experience h2,#education h2{margin-bottom:36px}
 .heading a,footer a{color:var(--blue)}
 .heading a:hover,footer a:hover{text-decoration:underline}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:54px 36px}

@@ -7,6 +7,10 @@ const projects = [
   ['artigIAno','ArtigIAno','Conversational AI','A voice and chat assistant for artisans who need to manage jobs and find supplies while working. The project connects a conversational interface to task-specific tools through Mastra.','TypeScript · Next.js · Mastra'],
   ['42_Learn2Slither','A snake that learns to play','Reinforcement learning','Instead of programming a route to the food, I used Q-learning. Over thousands of games, the agent updates its estimate of which move will pay off in each situation.','Python · Q-learning'],
   ['42_multilayer-perceptron','A neural network from scratch','Deep learning','I built a classifier with NumPy to understand how a network learns. It uses 30 measurements per sample from the Wisconsin breast cancer dataset to distinguish benign and malignant tumors.','NumPy · Matplotlib'],
+  ['MiniLLM-Lab','MiniLLM Lab','Language models','I built a small Python toolkit to load language models, inspect their vocabularies and run inference. It gives me a common setup for experimenting with different models.','PyTorch · Hugging Face'],
+  ['42_dslr','Sorting students by grades','Exploratory data analysis','Which course grades help predict a student’s Hogwarts house? I used histograms and scatter plots to explore the data, then built a logistic regression classifier from scratch.','Python · Data visualization · Logistic regression'],
+  ['42_ft_linear_regression','Estimating used car prices','Predictive modeling','How much does mileage tell us about a car’s price? I implemented gradient descent to fit a line to the data and plotted it against observed prices to see where predictions fell short.','Linear regression · Gradient descent'],
+  ['BritneySparkle_chatbot','BritneySparkle','Chatbot design','I built a playful chatbot that answers questions with Britney Spears lyrics. A simple web interface sends each question to a Python backend and displays the reply.','Python · HTML'],
 ]
 const roles = [
   ['2026','Hexagone AI','Machine Learning Engineer Intern','I worked with clients on sensitive data detection, ran demos and fine-tuned a named entity recognition model with LoRA. Recall rose from 82% to 96% on our evaluation set.'],
@@ -28,6 +32,21 @@ function Artwork({index}: {index:number}) {
     {index===3 && layers.map((layer,i)=>layer.map(j=><g key={i+'-'+j}>
       {layers[i+1]?.map(k=><line key={k} x1={90+i*100} y1={10+j*30} x2={190+i*100} y2={10+k*30} opacity=".45"/>)}
       <circle cx={90+i*100} cy={10+j*30} r="8" fill="currentColor"/></g>))}
+    {index===4 && ['Small','language','models'].map((word,i)=><g key={word} transform={`translate(${48+i*132} ${90+(i-1)**2*12})`}>
+      <rect width="120" height="48" rx="10" strokeWidth="2"/>
+      <text x="60" y="30" textAnchor="middle" fill="currentColor" stroke="none" fontFamily="monospace" fontSize="19">{word}</text>
+    </g>)}
+    {index===5 && ['#27539c','#b44220','#267257','#724492'].map((color,i)=><g key={color} fill={color} stroke="none">
+      {range(24).map(j=><circle key={j} r="4" cx={160+i%2*157+Math.cos(j*2.4)*Math.sqrt(j)*13} cy={70+Math.floor(i/2)*90+Math.sin(j*2.4)*Math.sqrt(j)*8}/>)}
+    </g>)}
+    {index===6 && <><path d="M75 41L405 189" strokeWidth="3"/>
+      {range(32).map(i=><circle key={i} cx={85+i*10} cy={46+i*4.48+Math.sin(i*2.1)*25+Math.cos(i*5)*10} r="4" fill="currentColor"/>)}</>}
+    {index===7 && <g strokeWidth="4" strokeLinejoin="round">
+      <path d="M104 42H275V111H159L126 135V111H104Z"/>
+      <path d="M205 126H376V186H350V208L318 186H205Z" fill="currentColor"/>
+      {[160,190,220].map(x=><circle key={x} cx={x} cy="77" r="5" fill="currentColor"/>)}
+      <path d="M245 156H337" stroke="white"/>
+    </g>}
   </svg>
 }
 
@@ -57,7 +76,11 @@ export default function App() {
       </section>
       <section id="experience"><h2>Experience</h2>
         {roles.map(([dates,company,role,description])=><article key={company}><small>{dates}</small><div><h3>{company}</h3><b>{role}</b></div><p>{description}</p></article>)}
-        <article><small>Education</small><div><h3>École 42</h3>Data architecture · 2024 – 2027</div><div><h3>MBA ESG Paris</h3>MBA, International Project Management · 2018 – 2019</div></article>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <article><small>2024 – 2027</small><h3>École 42</h3><p>Data Architecture</p></article>
+        <article><small>2018 – 2019</small><h3>MBA ESG Paris</h3><p>MBA in International Project Management</p></article>
       </section>
     </main>
     <footer id="contact"><h2>Let’s talk.</h2><a href="mailto:olgakapshai@protonmail.com">olgakapshai@protonmail.com <ArrowUpRight/></a><div className="links"><a href={linkedin}>LinkedIn ↗</a><a href={github}>GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
