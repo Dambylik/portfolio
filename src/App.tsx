@@ -15,6 +15,8 @@ const roles = [
   ['2025 – 2026','AIMIGO','AI R&D Engineer Intern','I built data pipelines for retrieval with Amazon S3 and FAISS, prototyped a voice assistant and automated model evaluations with MLflow.'],
   ['2022 – 2023','BFORCURE','Sales Operations Project Manager','I coordinated R&D, production and external partners on public tenders and improved the quality of ERP and CRM data.'],
   ['2019 – 2022','COSMECARE','International Project Manager','I managed product development budgets of up to €500,000 and coordinated more than 20 partners to bring five products into production.'],
+  ['Feb – Dec 2018','STEVIK','Key Account Manager','Based in Paris, I managed international accounts for a supplier of composite materials for the aerospace industry. My clients accounted for 40% of company revenue.'],
+  ['Sep 2015 – Dec 2017','RUTOURS','Business Development Manager','I structured the sales process and led sales and partnerships for a passenger transport company in Paris.'],
 ]
 
 function Artwork({repo}: {repo:string}) {
